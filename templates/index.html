@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Medicinal Plant Detection</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="card">
+
+<h1>🌿 Medicinal Plant Detection</h1>
+<p class="subtitle">Upload a leaf image to identify the plant</p>
+
+<div class="upload-area">
+
+<input type="file" id="imageInput" accept="image/*">
+
+<p>Drag & drop image or click to upload</p>
+
+</div>
+
+<div class="preview-container">
+<img id="previewImage">
+</div>
+
+<button id="predictBtn">Predict Plant</button>
+
+<div class="loader" id="loader"></div>
+
+<div class="result">
+<p id="prediction"></p>
+</div>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+body{
+
+margin:0;
+font-family: "Segoe UI", sans-serif;
+background: linear-gradient(135deg,#2b5876,#4e4376);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.app{
+
+width:100%;
+display:flex;
+justify-content:center;
+
+}
+
+.card{
+
+background:white;
+padding:40px;
+border-radius:16px;
+width:420px;
+text-align:center;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+
+}
+
+h1{
+
+margin-bottom:5px;
+color:#222;
+
+}
+
+.subtitle{
+
+color:#777;
+margin-bottom:25px;
+
+}
+
+.upload-area{
+
+border:2px dashed #aaa;
+padding:25px;
+border-radius:10px;
+cursor:pointer;
+margin-bottom:20px;
+transition:0.3s;
+
+}
+
+.upload-area:hover{
+
+border-color:#4e4376;
+background:#f7f7f7;
+
+}
+
+.upload-area input{
+
+width:100%;
+cursor:pointer;
+
+}
+
+.preview-container{
+
+margin-top:20px;
+
+}
+
+.preview-container img{
+
+width:260px;
+height:260px;
+object-fit:cover;
+border-radius:10px;
+display:none;
+border:2px solid #ddd;
+
+}
+
+button{
+
+margin-top:25px;
+background:#4e4376;
+color:white;
+border:none;
+padding:12px 40px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+button:hover{
+
+background:#372f57;
+
+}
+
+.loader{
+
+border:5px solid #eee;
+border-top:5px solid #4e4376;
+border-radius:50%;
+width:40px;
+height:40px;
+margin:20px auto;
+display:none;
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+
+}
+
+.result{
+
+margin-top:20px;
+font-size:20px;
+font-weight:600;
+color:#333;
+
+}
